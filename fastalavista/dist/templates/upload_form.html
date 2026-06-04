@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Meme</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <div class="container py-5">
+        <h2 class="mb-4">Upload your Fav Meme!</h2>
+        <form action="/upload" enctype="multipart/form-data" method="post" class="card p-4 shadow-sm">
+            <div class="mb-3">
+                <label for="file" class="form-label">Select a meme file</label>
+                <input class="form-control" type="file" name="file" accept="image/*" required>
+            </div>
+            <button class="btn btn-primary" type="submit">Upload</button>
+        </form>
+        <!-- <p>For developer only, please don't release in production = FastAPI in <a href="/docs">docs</a></p> -->
+    </div>
+</body>
+</html>

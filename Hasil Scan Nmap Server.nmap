@@ -1,0 +1,10 @@
+Starting Nmap 7.95 ( https://nmap.org ) at 2025-04-24 09:19 SE Asia Standard Time
+Nmap scan report for 10.1.19.10
+Host is up (0.030s latency).
+Not shown: 97 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+80/tcp   open  http
+5432/tcp open  postgresql
+
+Nmap done: 1 IP address (1 host up) scanned in 18.48 seconds

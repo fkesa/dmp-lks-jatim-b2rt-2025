@@ -1,0 +1,22 @@
+services:
+  app:
+    build:
+      context: src
+    restart: always
+    ports:
+    - "7000:8000"
+    environment:
+      DB_HOST: db
+      DB_USER: todo
+      DB_PASSWORD: todo
+      POSTGRES_DB: todo
+      JWT_SECRET_KEY: todo
+  db:
+    image: postgres:11.0
+    restart: always
+    ports:
+    - "5432:5432"
+    environment:
+      POSTGRES_USER: todo
+      POSTGRES_PASSWORD: todo
+      POSTGRES_DB: todo
